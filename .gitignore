@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+data/raw/
+
+# Drafts stay local until the paper is final
+paper/
+.DS_Store
